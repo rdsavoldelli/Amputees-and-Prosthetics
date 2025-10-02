@@ -1,2 +1,5 @@
-# Amputees-and-Prosthetics
-Resources and reflections on prosthetic technologies and rehabilitation for amputees, curated by RicardoMD.
+# Amputees and Prosthetics
+
+This repository gathers insights on prosthetic innovation, rehabilitation strategies, and patient-centered care for individuals with limb loss.
+
+Curated by RicardoMD.****
